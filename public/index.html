@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b0e">
+  <meta name="description" content="G.SMART MONEY ACADEMY — platform edukasi dan simulasi pembelajaran trading forex.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <title>G.SMART MONEY ACADEMY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="authView" class="auth-shell">
+    <div class="auth-brand">
+      <div class="brand-mark">G<span>.</span></div>
+      <div><b>G.SMART MONEY</b><small>ACADEMY</small></div>
+    </div>
+    <div class="auth-card">
+      <div class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</div>
+      <h1>Understand the market.<br><em>Build your knowledge.</em></h1>
+      <p class="muted">Belajar konsep, struktur harga, dan manajemen risiko melalui materi edukasi dan simulasi.</p>
+      <div class="tabs"><button class="tab active" data-tab="login">Masuk</button><button class="tab" data-tab="register">Buat akun</button></div>
+      <form id="authForm">
+        <label>Email<input id="email" type="email" autocomplete="email" placeholder="nama@email.com" required maxlength="190"></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Minimal 10 karakter" required minlength="10" maxlength="128"></label>
+        <button class="primary wide" id="authSubmit">Masuk ke Academy <span>↗</span></button>
+      </form>
+      <p id="authMessage" class="form-message" role="status"></p>
+      <small class="fine">Dengan membuat akun, kamu menggunakan platform ini untuk pembelajaran dan simulasi, bukan transaksi keuangan.</small>
+    </div>
+    <footer>© 2026 G.SMART MONEY ACADEMY · EDUCATION FIRST</footer>
+  </div>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand" href="#"><div class="brand-mark">G<span>.</span></div><div><b>G.SMART MONEY</b><small>ACADEMY</small></div></a>
+      <div class="side-label">LEARNING SPACE</div>
+      <nav>
+        <button class="nav-item active" data-page="overview"><span>⌂</span> Overview</button>
+        <button class="nav-item" data-page="courses"><span>▤</span> Learning path</button>
+        <button class="nav-item" data-page="chart"><span>⌁</span> Chart academy</button>
+        <button class="nav-item" data-page="journal"><span>✎</span> Practice journal</button>
+        <button class="nav-item" data-page="glossary"><span>◈</span> Glossary</button>
+        <button class="nav-item" data-page="risk"><span>◉</span> Risk management</button>
+        <button class="nav-item" data-page="quiz"><span>✦</span> Knowledge quiz</button>
+        <button class="nav-item admin-only hidden" data-page="admin"><span>⚙</span> Admin panel</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-box"><span class="gold">✦</span><b>Learn at your pace</b><small>Consistency over prediction.</small></div><button id="logoutBtn" class="logout">↪ Keluar akun</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">G.SMART MONEY / LEARNING HUB</div><h2 id="pageTitle">Overview</h2></div><div class="profile"><div class="avatar">G</div><div><b id="userEmail">Student</b><small id="userRole">ACADEMY MEMBER</small></div></div></header>
+      <section id="pageContent"></section>
+      <footer class="main-footer">G.SMART MONEY ACADEMY <span>•</span> Belajar dengan disiplin, pahami risiko.</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body></html>

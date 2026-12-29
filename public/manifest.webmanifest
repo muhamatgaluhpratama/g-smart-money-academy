@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "G.SMART MONEY ACADEMY",
+  "short_name": "G.SMART ACADEMY",
+  "description": "Platform edukasi dan simulasi pembelajaran pasar keuangan.",
+  "lang": "id-ID",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090b0e",
+  "theme_color": "#090b0e",
+  "icons": [{"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
